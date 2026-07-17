@@ -5,7 +5,7 @@ Daily algorithms practice in Python. One problem a day keeps the streak alive.
 ## How I work
 
 1. Pick a problem on LeetCode.
-2. Scaffold it: `python new_problem.py 1 "Two Sum" easy arrays --url https://leetcode.com/problems/two-sum/`
+2. Scaffold it: `python3 new_problem.py 1 "Two Sum" easy arrays --url https://leetcode.com/problems/two-sum/`
 3. Solve it in the generated `solution.py`, jot notes in `notes.md`.
 4. Commit and push:
    ```bash
